@@ -8,4 +8,5 @@
 *   [Custom Buttons](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-Custom-Buttons)
 *   [History](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-History)
 *   [License](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-License)
-*   [token-generation-steps.md](/farhan7reza7/if-follow-package/wiki/token%E2%80%90generation%E2%80%90steps.md)
+*   [Token generation steps](/farhan7reza7/if-follow-package/wiki/token%E2%80%90generation%E2%80%90steps.md)
+*   [GitHub registry steps](https://github.com/farhan7reza7/if-follow-package/wiki/Github-Packages-registry-Steps)
