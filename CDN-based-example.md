@@ -28,6 +28,8 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
 
       const followController = ifFollow(yourUsername, yourToken);
 
+      // Use if-follow-package Methods on created instance(followController)
+
      </script>
 
   </body>
