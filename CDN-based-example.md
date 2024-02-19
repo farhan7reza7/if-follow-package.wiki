@@ -32,6 +32,10 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
 
      </script>
 
+     <!-- Or not mix html with javascript -->
+     <!-- For this include a script tag for script using if-follow-package -->
+     <!-- example: <script src="follow-control.js"></script> -->
+
   </body>
 
 </html>
