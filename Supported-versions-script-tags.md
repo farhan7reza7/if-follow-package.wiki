@@ -15,3 +15,7 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
     <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/if-follow-package@2.1.4/lib/index.min.js"></script>
 ```
+
+### For more information, support or help, contact us:
+[![Farhan Reza's GitHub](https://img.shields.io/badge/GitHub-FarhanReza-blue)](https://github.com/farhan7reza7)
+[![Farhan Reza's LinkedIn](https://img.shields.io/badge/LinkedIn-FarhanReza-blue)](https://www.linkedin.com/in/farhan7reza7/)
