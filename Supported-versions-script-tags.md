@@ -2,7 +2,7 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
 
 ### Welcome to the `supported versions script tags` of `if-follow-package`!
 
-## Version 2.2.0(`Latest`)
+## Version 2.2.0(`latest`)
 
 ```html
     <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
