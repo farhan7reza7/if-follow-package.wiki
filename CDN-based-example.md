@@ -9,11 +9,15 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
   <head>
     <!-- Download if-follow-package from CDN -->
     
+    <!-- Always if-follow-package dependency axios tag before if-follow- 
+    package tag -->
     <script         
       src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"> 
     </script>
+
+    <!-- if-follow-package tag after its dependency axios tag -->
     <script src="https://cdn.jsdelivr.net/npm/if-follow- 
-      package@2.1.4/lib/index.min.js">
+      package@2.2.0/lib/index.min.js">
     </script>
 
   </head>
