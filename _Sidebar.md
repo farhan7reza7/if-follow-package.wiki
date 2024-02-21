@@ -13,3 +13,4 @@
 *   [GitHub registry steps](https://github.com/farhan7reza7/if-follow-package/wiki/Github-Packages-registry-Steps)
 *   [Supported versions script tags](https://github.com/farhan7reza7/if-follow-package/wiki/Supported-versions-script-tags)
 *   [CDN based example](https://github.com/farhan7reza7/if-follow-package/wiki/CDN-based-example)
+*   [Built in  codes](https://github.com/farhan7reza7/if-follow-package/wiki/Built-in--codes)
