@@ -7,17 +7,19 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
 ```javascript
 
 // Test case: user is a follower
-const result1 = followController.isFollower('farhan7reza7');
+const result1 = followController.isFollower('spirito7phil');
 
 result1.then((result) => {
-    console.log(result);  // Output: "Yes, farhan7reza7 follows you!"
+    console.log(result);  // Output: "Yes, spirito7phil follows you!" Or
+                          //         "No, spirito7phil does not follow you!"
 });
 
 // Test case: user is not a follower
-const result2 = followController.isFollower('diff-ymd-package');
+const result2 = followController.isFollower('sindresorhus');
 
 result2.then((result) => {
-  console.log(result);  // Output: "No, diff-ymd-package does not follow you!"
+  console.log(result);  // Output: "No, sindresorhus does not follow you!" Or
+                        //         "Yes, sindresorhus follows you!"
 });
 
 ```
@@ -27,17 +29,19 @@ result2.then((result) => {
 ```javascript
 
 // Test case: user is followed
-const result3 = followController.isFollowing('farhan7reza7');
+const result3 = followController.isFollowing('spirito7phil');
 
 result3.then((result) => {
-  console.log(result); // Output: "Yes, you follow farhan7reza7!"
+  console.log(result); // Output: "Yes, you follow spirito7phil!" Or
+                       //         "No, you do not follow spirito7phil!"
 });
 
 // Test case: user is not followed
 const result4 = followController.isFollowing('anaseem80');
 
 result4.then((result) => {
-  console.log(result);  // Output: "No, you do not follow anaseem80!"
+  console.log(result);  // Output: "No, you do not follow anaseem80!" Or
+                        //           "Yes, you follow anaseem80!" 
 });
 
 ```
@@ -49,7 +53,7 @@ result4.then((result) => {
 const result5 = followController.totalFollowers();
 
 result5.then((result) => {
-  console.log(result);  // Output: "Your total Followers: 1657"
+  console.log(result);  // Output: "Your total Followers: 1657(depends on your account)" 
 });
 
 ```
@@ -61,7 +65,7 @@ result5.then((result) => {
 const result6 = followController.totalFollowings();
 
 result6.then((result) => {
-  console.log(result);  // Output: "Your total Followings: 1067`
+  console.log(result);  // Output: "Your total Followings: 1067`(depends on your account)
 });
 
 ```
@@ -73,7 +77,7 @@ result6.then((result) => {
 const result7 = followController.whoNotFollowingBack();
 
 result7.then((result) => {
-  console.log(result); // Output: ["diff-ymd-package", "Open-Sourced-Org", "username4", "usernameN"]
+  console.log(result); // Output: ["sindresorhus", "getify", "username4", "usernameN"](depends on your account)
 }); 
 
 ```
@@ -85,7 +89,7 @@ result7.then((result) => {
 const result8 = followController.whoFollowingBack();
 
 result8.then((result) => {
-  console.log(result); // Output: ["farhan7reza7", "username2", "username3", "usernameN"]
+  console.log(result); // Output: ["spirito7phil", "username2", "username3", "usernameN"](depends on your account)
 }); 
 
 ```
@@ -95,17 +99,19 @@ result8.then((result) => {
 ```javascript
 
 // Test case: user is following back
-const result9 = followController.isFollowingBack('farhan7reza7');
+const result9 = followController.isFollowingBack('spirito7phil');
 
 result9.then((result) => {
-  console.log(result); // Output: "Yes, farhan7reza7 following back!"
+  console.log(result); // Output: "Yes, spirito7phil following back!" Or
+                       //         "No, spirito7phil does not following back!" 
 });  
 
 // Test case: user is not following back
-const result10 = followController.isFollowingBack('diff-ymd-package');
+const result10 = followController.isFollowingBack('sindresorhus');
 
 result10.then((result) => {
-  console.log(result); // Output: "No, diff-ymd-package does not following back!"
+  console.log(result); // Output: "No, sindresorhus does not following back!" Or
+                       //          "Yes, sindresorhus following back!"
 }); 
 
 ```
@@ -115,13 +121,8 @@ result10.then((result) => {
 ```javascript
 
 // Test case: unfollow a user who is not following back
-const result11 = followController.unfollowNotFollowingBack('diff-ymd-package');
-                 //Console Output: "Unfollowed: diff-ymd-package"
-
-// not needed to console, because internally log message, just only call
-result11.then((result) => {
-  console.log(result); // Output: "undefined"
-}); 
+const result11 = followController.unfollowNotFollowingBack('sindresorhus');
+                 //Console Output: "Unfollowed: sindresorhus"(depends on your account)
 
 ```
 
@@ -131,15 +132,11 @@ result11.then((result) => {
 
 // Test case: unfollow all users who are not following back
 const result12 = followController.unfollowAllNotFollowingBack();
-                 /* Console Output: "Unfollowed: Open-Sourced-Org"
+                 /* Console Output: "Unfollowed: getify"
                                     "Unfollowed: username2"
                                     "Unfollowed: username3"
-                                    "Unfollowed: usernameN"*/
-     
-// not return anything, and internally log message, just only call
-result12.then((result) => {
-  console.log(result); // Output: "undefined"
-});       
+                                    "Unfollowed: usernameN"*/(depends on your account)
+         
  
 ```
 
