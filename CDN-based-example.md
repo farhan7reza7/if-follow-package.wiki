@@ -49,6 +49,10 @@ Use if-follow-package Methods on created instance(followController)
 
 <a href="https://github.com/farhan7reza7/if-follow-package#use-methods-to-manage-follow">Use Methods to manage follow, See here</a>
 
+Get `Built in  codes` `for using` if-follow-package `any Method`
+
+[Get Built in codes here](https://github.com/farhan7reza7/if-follow-package/wiki/Built-in--codes)
+
 ### For more information, support or help, contact us:
 [![Farhan Reza's GitHub](https://img.shields.io/badge/GitHub-FarhanReza-blue)](https://github.com/farhan7reza7)
 [![Farhan Reza's LinkedIn](https://img.shields.io/badge/LinkedIn-FarhanReza-blue)](https://www.linkedin.com/in/farhan7reza7/)
