@@ -2,6 +2,7 @@
 *   [Overview](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-Overview)
 *   [Installation](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-Installation)
 *   [Usages](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-Usages)
+*   [API References](https://github.com/farhan7reza7/if-follow-package/wiki/API-References)
 *   [API Documentation](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-API-Documentation)
 *   [Best Practices](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-Best-Practices)
 *   [Contributing guides](/farhan7reza7/if-follow-package/wiki/if%E2%80%90follow%E2%80%90package-Contributing-guides)
