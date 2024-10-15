@@ -17,7 +17,7 @@ Welcome to the [if-follow-package](https://github.com/farhan7reza7/if-follow-pac
 
     <!-- if-follow-package tag after its dependency axios tag -->
     <script src="https://cdn.jsdelivr.net/npm/if-follow- 
-      package@2.2.0/lib/index.min.js">
+      package@3.0.1/lib/index.min.js">
     </script>
 
   </head>
